@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tirupati Cafe</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#0f172a;
+  color:white;
+  overflow-x:hidden;
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+  background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+  url("https://images.unsplash.com/photo-1504674900247-0877df9cc836") center/cover no-repeat;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+}
+
+.hero h1{
+  font-size:4rem;
+  color:#ffb703;
+}
+
+.hero p{
+  margin-top:15px;
+  font-size:1.2rem;
+  opacity:0.9;
+}
+
+.hero button{
+  margin-top:30px;
+  padding:14px 40px;
+  border:none;
+  border-radius:30px;
+  font-size:1rem;
+  font-weight:600;
+  background:#ffb703;
+  color:#000;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.hero button:hover{
+  transform:translateY(-5px);
+}
+
+/* SECTION */
+section{
+  padding:80px 8%;
+}
+
+/* ABOUT */
+.about{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+  align-items:center;
+}
+
+.about img{
+  width:100%;
+  border-radius:20px;
+}
+
+.about h2{
+  color:#ffb703;
+  margin-bottom:15px;
+  font-size:2.5rem;
+}
+
+/* MENU GRID */
+.menu-title{
+  text-align:center;
+  font-size:2.5rem;
+  margin-bottom:50px;
+  color:#ffb703;
+}
+
+.menu-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+}
+
+.menu-card{
+  background:rgba(255,255,255,0.05);
+  border-radius:20px;
+  overflow:hidden;
+  transition:0.3s;
+  backdrop-filter:blur(10px);
+}
+
+.menu-card:hover{
+  transform:translateY(-10px);
+}
+
+.menu-card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+}
+
+.menu-card h3{
+  padding:15px;
+  font-size:1.2rem;
+}
+
+.menu-card p{
+  padding:0 15px 20px;
+  opacity:0.8;
+}
+
+/* RESERVATION */
+.reservation{
+  background:linear-gradient(135deg,#ffb703,#fb8500);
+  border-radius:30px;
+  text-align:center;
+  padding:60px 20px;
+  color:black;
+}
+
+.reservation h2{
+  font-size:2.5rem;
+}
+
+.reservation button{
+  margin-top:20px;
+  padding:14px 40px;
+  border:none;
+  border-radius:30px;
+  font-weight:600;
+  background:black;
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.reservation button:hover{
+  transform:translateY(-5px);
+}
+
+/* CONTACT */
+.contact{
+  text-align:center;
+}
+
+.contact h2{
+  color:#ffb703;
+  margin-bottom:20px;
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  background:#020617;
+  font-size:0.9rem;
+  opacity:0.7;
+}
+
+@media(max-width:900px){
+  .about{
+    grid-template-columns:1fr;
+  }
+  .hero h1{
+    font-size:2.5rem;
+  }
+}
+
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Tirupati Cafe</h1>
+  <h2>Ramamurthy Nagar & Whitefield</h2>
+  <p>Authentic Taste. Fresh Ingredients. Memorable Moments.</p>
+  <button>Explore Menu</button>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+  <div>
+    <h2>Welcome to Tirupati Cafe</h2>
+    <p>
+      Experience a delightful blend of traditional South Indian flavors 
+      and modern culinary creativity. At Tirupati Cafe, every dish is 
+      prepared with passion and fresh ingredients to bring you 
+      unforgettable taste and comfort.
+    </p>
+  </div>
+  <img src="image.png" alt="Restaurant Interior">
+</section>
+
+<!-- MENU -->
+<section>
+  <h2 class="menu-title">Popular Dishes</h2>
+
+  <div class="menu-grid">
+
+    <div class="menu-card">
+      <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0" alt="Dosa">
+      <h3>Masala Dosa</h3>
+      <p>Crispy golden dosa filled with spiced potato masala.</p>
+    </div>
+
+    <div class="menu-card">
+      <img src="https://feeds.abplive.com/onecms/images/uploaded-images/2023/01/12/497b5deb1c1941cc14a661fd1c2668ca1673546629057208_original.jpg?impolicy=abp_cdn&imwidth=720" alt="Biryani">
+      <h3>Hyderabadi Biryani</h3>
+      <p>Rich aromatic rice cooked with authentic spices.</p>
+    </div>
+
+    <div class="menu-card">
+      <img src="https://www.cookwithmanali.com/wp-content/uploads/2019/05/Paneer-Butter-Masala-Recipe.jpg" alt="Paneer Butter Masala">
+      <h3>Paneer Butter Masala</h3>
+      <p>Soft paneer cubes in creamy tomato gravy.</p>
+    </div>
+
+    <div class="menu-card">
+      <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c" alt="Dessert">
+      <h3>Special Desserts</h3>
+      <p>Delicious sweets to complete your perfect meal.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- RESERVATION -->
+<section class="reservation">
+  <h2>Book Your Table Today</h2>
+  <p>Enjoy a delightful dining experience with family & friends.</p>
+  <button>Reserve Now</button>
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+  <h2>Contact Us</h2>
+  <p>Email: tirupaticafe@gmail.com</p>
+  <p>Phone: +91 98765 43210</p>
+  <p>Location: Main Street, Bangalore</p>
+</section>
+
+<footer>
+  © 2026 Tirupati Cafe. All Rights Reserved.
+</footer>
+
+</body>
+</html>
